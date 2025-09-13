@@ -1,0 +1,15 @@
+.tete {
+    position: fixed;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+    margin-top: 15px;
+    font-size: 1.5rem;
+   
+
+}
+

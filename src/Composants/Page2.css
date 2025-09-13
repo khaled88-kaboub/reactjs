@@ -1,0 +1,44 @@
+.ensemble {
+    width: 90%;
+}
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.alignement {
+    text-align: center;
+    font-size: 3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+ .G1 ,.G2 , .G3 , .G4 , .G5  {
+    border-radius: 8px;
+    border-style: solid ;
+    border-width: 0.5px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 4px 11px 122px -4px rgba(0,0,0,0.85);
+-webkit-box-shadow: 4px 11px 122px -4px rgba(0,0,0,0.85);
+-moz-box-shadow: 4px 11px 122px -4px rgba(0,0,0,0.85);
+}
+
+.G1 {
+    background-color: orange;
+}
+.G2 {
+    background-color: aqua;
+}
+.G3 {
+    background-color: darkcyan;
+}
+.G4 {
+    background-color: indianred;
+}
+.G5 {
+    background-color: seagreen;
+}
